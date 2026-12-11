@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+data/
+models/
+*.pt
+dataset/
+LEGO brick images v1/
+Collada models/
+# lecture slides / TP handouts (course material, large)
+*.pptx
+*.docx
+lec16-flowmatching.pdf
