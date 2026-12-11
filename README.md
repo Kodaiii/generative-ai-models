@@ -1,10 +1,10 @@
 # Generative AI
 
 
-Variational Auto-Encoders
-GANs
-Autoregressive models
-Diffusion models
-Flow-based models 
+Variational Auto-Encoders <br>
+GANs <br>
+Autoregressive models <br>
+Diffusion models <br>
+Flow-based models
 
 Datasets and trained weights are not included. Install deps with through the requirements.txt.
