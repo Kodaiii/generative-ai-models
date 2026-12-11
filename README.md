@@ -7,4 +7,4 @@ Autoregressive models <br>
 Diffusion models <br>
 Flow-based models
 
-Datasets and trained weights are not included. Install deps with through the requirements.txt.
+Datasets and trained weights are not included. Install dependancies with the requirements.txt.
